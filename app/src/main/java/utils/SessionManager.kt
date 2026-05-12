@@ -1,4 +1,4 @@
-package com.example.classmate_reminders
+package com.example.classmate_reminders.utils
 
 import android.content.Context
 import android.content.SharedPreferences
